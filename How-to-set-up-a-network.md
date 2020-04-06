@@ -1,6 +1,6 @@
 Run arm emulator:  
 ```
-    arm_emulator -m linux -f zImage.arm-emulator -r rootfs.ext2
+arm_emulator -m linux -f zImage.arm-emulator -r rootfs.ext2
 ```
 Open another terminal on the host and edit ‘forward.sh‘:  
 ```
