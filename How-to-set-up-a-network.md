@@ -9,11 +9,15 @@ TUN_DEV="tun0" # emulator created networt device
 TUN_IP="10.0.0.1"
 TUN_PEER_IP="10.0.0.2"
 ```
-Run forward.sh in root mode  
+Run forward.sh in root mode:  
 ```
 sudo bash forward.sh
 ```
-Back to arm emulator
+Ping test for host:  
 ```
-ping 8.8.8.8
+ping 10.0.0.2
+```
+Back to arm emulator:  
+```
+ping 10.0.0.1
 ```
